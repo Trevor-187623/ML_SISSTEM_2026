@@ -1,0 +1,8 @@
+turicreate==6.4.1
+pandas==1.4.4
+numpy==1.23.5
+matplotlib>=3.4
+seaborn>=0.11
+pyarrow>=12
+jupyter>=1.0
+ipykernel>=6.0
